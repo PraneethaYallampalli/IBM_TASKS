@@ -8,7 +8,7 @@ CREATE COMPUTE MODULE route2label_Compute
 		 IF (InputRoot.JSON.Data.Customer.paymentType = 'netbanking') THEN
 		   SET OutputLocalEnvironment.Destination.RouterList.DestinationData.labelName = 'netbank';
 		ELSEIF(InputRoot.JSON.Data.Customer.paymentType = 'card') THEN
-		    SET OutputLocalEnvironment.Destination.RouterList.DestinationData.labelName = 'netbank'; 
+		    SET OutputLocalEnvironment.Destination.RouterList.DestinationData.labelName = 'card'; 
 	    ELSE
 		    SET OutputLocalEnvironment.Destination.RouterList.DestinationData.labelName = 'unknown'; 
 		END IF;
